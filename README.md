@@ -1,6 +1,6 @@
 # Angel Miranda (Caliko06)
 
-Reverse engineering, x86 → WebAssembly, Rust. And some graph theory.
+Max Payne 1 and 2, Need for Speed Underground and a PS3 F1 game, recompiled from their original code so they run in your browser tab. No emulator. Also a graph theory preprint proving the sharp constant 4√3/9 ([doi:10.5281/zenodo.25365239](https://doi.org/10.5281/zenodo.25365239)).
 
 - **[nfsu.cc](https://nfsu.cc)**: Need for Speed Underground (2003) running in the browser, statically recompiled from x86 to WebAssembly. [Repo](https://github.com/Caliko06/need-for-speed-underground-browser)
 - **[maxpayne.cc](https://maxpayne.cc)**: Max Payne (2001) in the browser, same method. [Repo](https://github.com/Caliko06/maxpayne-re)
